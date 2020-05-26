@@ -1,0 +1,2 @@
+Monitoring Tool that i will use is Zabbix . In this we can choose web monitoring tool that have feature monitoring  http an,https and http proxy. From that you can use template script that find in Zabbix Web page and configure the Server that you wanna to monitor . The avantage of this feature is that you can monitor response time  of webpage ,response time of code.
+ 
